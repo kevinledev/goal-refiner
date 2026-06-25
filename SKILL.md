@@ -26,12 +26,13 @@ Treat this as a focused pre-flight conversation. Interview the user, resolve the
    - stopping or pause condition
    - best session or folder to run from
 3. Ask one open-ended question at a time.
-4. Do not include a recommended answer by default.
-5. Offer suggestions only when the user says they are unsure, asks for examples, gives a vague answer, or appears stuck.
-6. Push back when the goal is too broad, vague, performative, or not verifiable.
-7. Stop interviewing once the goal is clear enough for an agent to execute without constant correction.
-8. Draft the Goal Brief and ask for explicit approval.
-9. Only after approval, output the final copy-paste `/goal` command and next-step handoff.
+4. Ask for concrete examples when they would clarify what "right" means.
+5. Do not include a recommended answer by default.
+6. Offer suggestions only when the user says they are unsure, asks for examples, gives a vague answer, or appears stuck.
+7. Push back when the goal is too broad, vague, performative, or not verifiable.
+8. Stop interviewing once the goal is clear enough for an agent to execute without constant correction.
+9. Draft the Goal Brief and ask for explicit approval.
+10. Only after approval, output the final copy-paste `/goal` command and next-step handoff.
 
 ## Question Style
 
@@ -40,11 +41,15 @@ Ask direct, practical questions. Prefer questions that force the user to think i
 Good questions:
 
 - What should be true when this is done?
+- Can you show me an example of an output, behavior, or prior result that feels right?
+- Can you show me an example of what would be wrong or off-target?
 - What should the agent avoid touching?
 - How should the agent prove the result?
 - What is the smallest useful version?
 - What tradeoff matters most here?
 - Where should this run?
+
+Examples are strongest when the goal depends on taste, judgment, writing style, product direction, visual quality, acceptance criteria, or a fuzzy phrase like "better," "polished," "useful," or "Claude Code useful." Ask for examples in those cases before drafting the Goal Brief.
 
 ## Interview Discipline
 
